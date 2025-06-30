@@ -11,9 +11,12 @@ export default function LandingPage() {
         transition={{ duration: 0.6 }}
         className="flex flex-col items-center"
       >
-        <motion.div className="mt-7">
+        <header className="w-full mt-12">
           <Navbar />
-        </motion.div>
+        </header>
+        {/* <motion.div className="">
+          
+        </motion.div> */}
 
         <motion.div className="mt-40">
           <Hero />

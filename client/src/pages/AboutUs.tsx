@@ -29,12 +29,12 @@ export default function AboutUs() {
   return (
     <>
       <motion.div
-        initial={{ opacity: 0, y: 40 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
+        // initial={{ opacity: 0, y: 40 }}
+        // animate={{ opacity: 1, y: 0 }}
+        // transition={{ duration: 0.6 }}
         className="flex flex-col w-full items-center"
       >
-        <motion.div className="mt-7">
+        <motion.div className="mt-10">
           <Navbar />
         </motion.div>
 
