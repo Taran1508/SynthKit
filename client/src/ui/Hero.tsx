@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { Search } from "lucide-react";
+import { Link } from "react-router-dom";
 
 export default function Hero() {
   return (
@@ -27,8 +28,10 @@ export default function Hero() {
           </h3>
 
           <motion.div className="flex gap-10 justify-center">
-            <Button className="mt-10 " variant="outline">
-              <Search /> Explore Tools
+            <Button asChild className="mt-10 " variant="outline">
+              <Link to="/explore">
+                <Search /> Explore Tools
+              </Link>
             </Button>
 
             <Button className="mt-10 " variant="logintype">
