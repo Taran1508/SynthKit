@@ -13,9 +13,9 @@ export default function Navbar() {
   const navLinks = [
     { name: "Home", path: "/" },
     { name: "About", path: "/about" },
-    { name: "Explore", path: "/tools" },
-    { name: "Insights", path: "/blog" },
-    { name: "What's New", path: "/news-letter" },
+    { name: "Explore", path: "/explore" },
+    { name: "Insights", path: "/insights" },
+    { name: "What's New", path: "/whats-new" },
   ];
   return (
     <>
@@ -43,9 +43,11 @@ export default function Navbar() {
               </NavigationMenuItem>
             ))}
             <NavigationMenuItem className="from-muted/50 ml-4 mt-2 mr-48 text-center to-muted flex h-[5px]  flex-col justify-end rounded-md no-underline outline-hidden select-none focus:shadow-md">
-              <Button variant="logintype" size="login">
-                Login
-              </Button>
+              <Link to="/login">
+                <Button variant="logintype" size="login">
+                  Login
+                </Button>
+              </Link>
             </NavigationMenuItem>
           </NavigationMenuList>
         </NavigationMenu>
